@@ -1,0 +1,56 @@
+name: Ask a question
+description: Ask the spm1d.org Support team a question
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Before you ask
+
+        Terms:
+        
+        - This free support forum is public. Anything you post here will be visible to everyone in the world.
+        - Questions and answers may be made public in the spm1d.org knowledge base at the discretion of the spm1d.org Support team.
+        - Free support is limited to 20 minutes per month per user.
+        - Data analysis support is unavailable in this forum. Please do not upload data or link to datasets.
+        - Bugs are not supported in this forum. If you discover a bug in a specific package, please report it by going to that package's Issues page on GitHub and submitting a **Bug report**.
+        - spm1d.org support is currently limited to the following packages:
+            - spm1d-v0.5  (https://github.com/spm1d-org/spm1d-v0.5)
+            - rft1d  (https://github.com/spm1d-org/rft1d)
+            - power1d  (https://github.com/spm1d-org/power1d)
+            - registration1d  (https://github.com/spm1d-org/registration1d)
+            - spm1d-v0.4 -- bug reports only  (https://github.com/spm1d-org/spm1d-v0.4)
+            - spm1d-matlab-v0.4 -- bug reports only  (https://github.com/spm1d-org/spm1d-matlab-v0.4)
+        
+        If you require support beyond these Terms, please contact consulting@spm1d.org.
+
+        
+  - type: dropdown
+    id: package
+    attributes:
+      label: Package
+      options:
+        - spm1d
+        - rft1d
+        - power1d
+        - registration1d
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: e.g. 0.5.0
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: Code (optional)
+      description: Paste the shortest code that shows your question
+      render: python
