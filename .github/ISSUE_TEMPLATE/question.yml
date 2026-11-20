@@ -20,10 +20,19 @@ body:
             - registration1d  (https://github.com/spm1d-org/registration1d)
             - spm1d-v0.4 -- bug reports only  (https://github.com/spm1d-org/spm1d-v0.4)
             - spm1d-matlab-v0.4 -- bug reports only  (https://github.com/spm1d-org/spm1d-matlab-v0.4)
+        - Inactive issues will be auto-closed after 14 days.
+        - These terms are subject to change.
         
         If you require support beyond these Terms, please contact consulting@spm1d.org.
 
         
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: Agreement
+      options:
+        - label: I agree to the terms above
+          required: true
   - type: dropdown
     id: package
     attributes:
