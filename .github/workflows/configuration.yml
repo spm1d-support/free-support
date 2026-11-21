@@ -1,11 +1,8 @@
-name: issues
+name: configuration check
 
 on:
   issues:
     types: [opened, edited]
-  schedule:
-    - cron: '0 23 * * *'
-  workflow_dispatch:
 
 permissions:
   contents: read
@@ -16,11 +13,11 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  issues:
+  check:
     runs-on: ubuntu-24.04
     steps:
     - uses: actions/checkout@v5
-    - name: Check issues
+    - name: Check the configuration
       run: python scripts/issues.py
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
