@@ -44,11 +44,17 @@ body:
         - registration1d
     validations:
       required: true
-  - type: input
-    id: version
+  - type: textarea
+    id: configuration
     attributes:
-      label: Version
-      placeholder: e.g. 0.5.0
+      label: Configuration
+      description: |
+        Paste the output of get_config()
+        - spm1d: `print( spm1d.get_config() )`
+        - rft1d: `print( rft1d.get_config() )`
+        - power1d: `print( power1d.get_config() )`
+        - registration1d: `print( registration1d.get_config() )`
+      render: text
     validations:
       required: true
   - type: textarea

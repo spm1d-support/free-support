@@ -1,0 +1,29 @@
+name: issues
+
+on:
+  issues:
+    types: [opened, edited]
+  schedule:
+    - cron: '0 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+concurrency:
+  group: issues
+  cancel-in-progress: false
+
+jobs:
+  issues:
+    runs-on: ubuntu-24.04
+    steps:
+    - uses: actions/checkout@v5
+    - name: Check issues
+      run: python scripts/issues.py
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        REPO: ${{ github.repository }}
+        EVENT: ${{ github.event_name }}
+        ISSUE: ${{ github.event.issue.number }}
+        MAINTAINERS: 0todd0000
