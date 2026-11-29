@@ -8,12 +8,10 @@ body:
 
         Terms:
         
-        - This free support forum is public. Anything you post here will be visible to everyone in the world.
-        - Questions and answers may be made public in the spm1d.org knowledge base at the discretion of the spm1d.org Support team.
-        - Free support is limited to 20 minutes per month per user.
+        - This free support forum is public. All posts are visible to the world.
         - Data analysis support is unavailable in this forum. Please do not upload data or link to datasets.
         - Bugs are not supported in this forum. If you discover a bug in a specific package, please report it by going to that package's Issues page on GitHub and submitting a **Bug report**.
-        - spm1d.org support is currently limited to the following packages:
+        - spm1d.org support currently supports these packages:
             - spm1d-v0.5  (https://github.com/spm1d-org/spm1d-v0.5)
             - rft1d  (https://github.com/spm1d-org/rft1d)
             - power1d  (https://github.com/spm1d-org/power1d)
@@ -67,5 +65,5 @@ body:
     id: code
     attributes:
       label: Code (optional)
-      description: Paste the shortest code that shows your question
+      description: Optionally paste code related to your question
       render: python
